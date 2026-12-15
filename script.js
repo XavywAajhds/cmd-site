@@ -312,7 +312,8 @@
 
     const sourceLink = document.createElement('a');
     sourceLink.className = 'play-button';
-    sourceLink.href = 'https://github.com/gn-math/assets/tree/main/' + encodeURIComponent(game.id);
+    sourceLink.href = 'https://github.com/gn-math/assets/tree/main/' +
+      encodeURIComponent(game.sourcePath || game.id);
     sourceLink.target = '_blank';
     sourceLink.rel = 'noopener noreferrer';
     sourceLink.setAttribute('aria-label', 'View the ' + game.name + ' source folder on GitHub');

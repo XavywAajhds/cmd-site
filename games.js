@@ -6,8 +6,16 @@ window.CMD_GAMES = [
         "featured":  false,
         "special":  [
                         "emulator",
-                        "flash"
-                    ]
+            "flash"
+        ]
+    },
+    {
+        "id":  63,
+        "name":  "Angry Birds",
+        "cover":  null,
+        "featured":  false,
+        "special":  [],
+        "sourcePath":  "angry-birds-cffa09e"
     },
     {
         "id":  116,

@@ -17,4 +17,4 @@ Open `index.html` in a browser.
 - `index.html` — page structure and sections
 - `style.css` — visual theme and responsive layout
 - `script.js` — matrix effect, navigation, clock, and catalog interactions
-- `games.js` — catalog metadata for the 39 indexed source folders
+- `games.js` — catalog metadata for 40 game/source entries
