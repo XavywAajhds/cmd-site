@@ -293,14 +293,6 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   background: radial-gradient(ellipse at 88% 40%, rgba(14,78,42,.12), transparent 38%),
     linear-gradient(180deg, rgba(3,8,5,.91), rgba(4,10,6,.97));
 }
-.about-content {
-  display: grid; grid-template-columns: minmax(220px,.65fr) minmax(0,1.35fr);
-  gap: clamp(40px,8vw,110px); align-items: start;
-}
-.about-intro {
-  max-width: 350px; margin: 4px 0 0; color: #a7b9ac; font-family: var(--heading);
-  font-size: clamp(1.15rem,1.8vw,1.45rem); line-height: 1.75;
-}
 .feature-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 13px; }
 .feature-card {
   position: relative; min-height: 205px; padding: 22px 18px 20px; overflow: hidden;
@@ -468,8 +460,6 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   .terminal-card:hover { transform: translateY(-2px); }
   .hero-bottom { display: none; }
   .content-section { padding: 84px 24px; scroll-margin-top: 75px; }
-  .about-content { grid-template-columns: 1fr; gap: 30px; }
-  .about-intro { max-width: 540px; }
   .feature-grid { gap: 12px; }
   .feature-card { min-height: 190px; padding: 20px 16px; }
   .games-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
