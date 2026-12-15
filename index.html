@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CMD — enter the command line.">
+  <title>CMD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">&gt;_</span>
+      <span class="brand-name">CMD</span>
+    </div>
+    <nav class="nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home" class="hero">
+    <p class="eyebrow"><span class="prompt">&gt;</span> system online</p>
+    <h1 class="title">
+      <span class="title-main" data-text="CMD">CMD</span>
+    </h1>
+    <p class="tagline">
+      <span id="typed"></span><span class="cursor" aria-hidden="true">_</span>
+    </p>
+    <p class="subtitle">Command the future. One line at a time.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#about">Enter the system</a>
+      <a class="btn btn-ghost" href="https://github.com/XavywAajhds" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <div class="status-bar">
+      <span class="status-item"><span class="dot"></span>SECURE CONNECTION</span>
+      <span class="status-item dim">NODE: CMD-01</span>
+      <span class="status-item dim" id="clock">00:00:00</span>
+    </div>
+  </main>
+
+  <section id="about" class="section">
+    <div class="section-inner">
+      <p class="section-label">// 01. ABOUT</p>
+      <h2 class="section-title">Built for the <span class="accent">command line</span>.</h2>
+      <p class="section-body">
+        CMD is a digital space inspired by the raw power of the terminal.
+        No noise. No clutter. Just signal — green on black, the way it was meant to be.
+      </p>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">&gt;_</div>
+          <h3 class="card-title">Fast</h3>
+          <p class="card-text">Lean, focused, and built to move at the speed of thought.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">#</div>
+          <h3 class="card-title">Clean</h3>
+          <p class="card-text">A minimal interface that puts the signal front and center.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">*</div>
+          <h3 class="card-title">Alive</h3>
+          <p class="card-text">A living backdrop of code, always in motion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-alt">
+    <div class="section-inner contact-inner">
+      <p class="section-label">// 02. CONTACT</p>
+      <h2 class="section-title">Open a <span class="accent">channel</span>.</h2>
+      <p class="section-body">Got something to build? Drop a line into the void.</p>
+      <a class="btn btn-primary" href="https://github.com/XavywAajhds" target="_blank" rel="noopener noreferrer">
+        <span class="btn-icon">&gt;</span> Find me on GitHub
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="footer-left">&gt;_ CMD</span>
+    <span class="footer-right">&copy; <span id="year"></span> CMD. All systems nominal.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
